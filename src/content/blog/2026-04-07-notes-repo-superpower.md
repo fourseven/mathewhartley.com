@@ -2,6 +2,7 @@
 title: The notes repo that runs itself
 date: 2026-04-07
 tags: AI, Claude Code, Engineering
+description: I stopped writing my own notes. A Claude Code agent logs each week into a plain markdown repo, so sessions start with yesterday's context, not a blank page.
 ---
 
 *Tidied up Jul 1 after other AI thought-leaders have stumbled across this pattern too.*
@@ -20,7 +21,7 @@ Working with Claude Code full-time added a new shape of the same problem. Every 
 
 ---
 
-The fix was embarrassingly small. A markdown repo for weekly notes, and instead of writing them myself I told Claude Code to do it.
+The fix was embarrassingly small. A markdown repo for weekly notes, and instead of writing them myself I told Claude Code to do it. (The layout it's settled into is in [my laptop setup post](/blog/2026-09-15-two-days-in-device-setup/).)
 
 The setup is a `CLAUDE.md` with a few instructions: on session start, read this week's notes; during work, log decisions, blockers, and next steps; before ending a session, write down where we left off. The repo has read and write access to all my downstream product repos, and I start every session from there. That's the whole thing - markdown files and instructions to an AI that's already in the loop on everything I'm doing, no fancy tooling, no database, no app.
 
